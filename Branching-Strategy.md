@@ -24,7 +24,9 @@ Side Note: You should be keeping your `feature` branch pure all the time. It sho
 6. Raise a PR from Staging to `master`, and have it merged 🎉 
 
 Congratulations, on contributing on the project 😃 
-
+<br />
+<br />
+<br />
 Now, look out for more issues at [Website learn - Issues](https://github.com/Real-Dev-Squad/website-learn/issues)
 
 Happy hacking 💻 
