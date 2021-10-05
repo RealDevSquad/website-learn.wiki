@@ -2,18 +2,18 @@
 
 ## Components identified
 * common
-  * header
-  * footer
-  * modal
-  * tag
-  * avatar
-  * button
-    * like
-* feed
-  * card
-    * card-blog
-    * card-video
-* bookmark
+  * [ ] header
+  * [ ] footer
+  * [ ] modal
+  * [ ] tag
+  * [ ] avatar
+  * [ ] button
+    * [ ] like
+* [ ] feed
+  * [ ] card
+    * [ ] card-blog
+    * [ ] card-video
+* [ ] bookmark
 
 ## Development environment
 * node version 16.6.1
