@@ -27,4 +27,6 @@
 * https://api-university.com/blog/the-api-mandate/
 * https://www.greycampus.com/blog/agile-and-scrum/agile-vs-scrum-vs-waterfall-vs-kanban
 * https://rubberduckdebugging.com/
+* https://javascript.plainenglish.io/proto-vs-prototype-in-js-140b9b9c8cd5
+* https://tighten.co/blog/adding-commits-to-a-pull-request/
 * Feel free edit / add
