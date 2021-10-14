@@ -2,12 +2,12 @@
 
 ## Components identified
 * common
-  * [ ] header
-  * [ ] footer
-  * [ ] modal
+  * [x] header
+  * [x] footer
+  * [x] modal
   * [ ] tag
   * [ ] avatar
-  * [ ] button
+  * [x] button
     * [ ] like
 * [ ] feed
   * [ ] card
